@@ -105,7 +105,7 @@ def load_model():
     )
 
     return tfidf, cosine_sim, df
-    try:
+try:
     tfidf, cosine_sim, df = load_model()
 
     st.success("✅ Recommendation model loaded successfully!")
